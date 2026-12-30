@@ -8,6 +8,7 @@ A fan-made fighting game from **Vista Larga Games**. Take one of 15 fighters thr
 
 ## Features
 
+- **Startup update check.** When a newer build is available for your platform, choose **View Release** or **Later**. Consoles show a QR code for the download page. You can still play offline.
 - **15 playable fighters.** Pick from the original nine or open **More** to play as High Abbot, Kull, Gulab Jamun, Black Dragon, Major Trouble or Voodoo.
 - **Two fighting engines.** Modern targets 60 FPS and adds timed combos, perfect blocks, throw escapes and recovery choices. Select **Options → Fighting Engine → Original** for classic timing and damage.
 - **14 arenas.** Fight in silhouette on the Roof or under the spinning fan in the Dojo. In Modern, the camera follows the gap between fighters so a straight jump keeps the same zoom.
@@ -76,7 +77,9 @@ On touch, tap a fighter twice to confirm. Slide across the D-pad for diagonals. 
 
 [Choose your platform in Releases](https://github.com/VistaLargaGames/Way-of-the-Warrior-Platinum/releases/latest). Windows, macOS, Linux, Android, Android Lite, iOS, Xbox Dev Mode, PlayStation and both Switch exports are on the same page.
 
-The iOS build requires a registered device. The PlayStation download is a PS4 package for testing, with PS5 compatibility unconfirmed. The Switch 2 launcher is experimental. All console versions still need hardware testing.
+The iOS download is an unsigned IPA. Use a sideloading tool to sign it with your own Apple account before installing.
+
+The PlayStation download is a PS4 package for testing, with PS5 compatibility unconfirmed. The Switch 2 launcher is experimental. All console versions still need hardware testing.
 
 ## Beta
 
