@@ -8,9 +8,9 @@ A fan-made fighting game from **Vista Larga Games**. Take one of 15 fighters thr
 
 ## Features
 
-- **Startup update check.** When a newer build is available for your platform, choose **View Release** or **Later**. Consoles show a QR code for the download page. You can still play offline.
+- **Startup update check.** When a newer build is available for your platform, choose **View Release** or **Later**. You can still play offline.
 - **15 playable fighters.** Pick from the original nine or open **More** to play as High Abbot, Kull, Gulab Jamun, Black Dragon, Major Trouble or Voodoo.
-- **Two fighting engines.** Modern targets 60 FPS and adds timed combos, perfect blocks, throw escapes and recovery choices. Select **Options → Fighting Engine → Original** for classic timing and damage.
+- **Two fighting engines.** Modern is the default. It targets 60 FPS and adds timed combos, perfect blocks, throw escapes and recovery choices. Select **Options → Fighting Engine → Original** for classic timing and damage.
 - **14 arenas.** Fight in silhouette on the Roof or under the spinning fan in the Dojo. In Modern, the camera follows the gap between fighters so a straight jump keeps the same zoom.
 - **Tournament and local versus.** Resume a tournament between fights, chase a local high score, challenge the CPU or play a friend on the same device.
 - **Practice.** Set the dummy to block high or low, watch the damage counter and rehearse finishers and stage fatalities without a time limit.
