@@ -1,8 +1,8 @@
 # Way of the Warrior Platinum
 
-**[Downloads](https://github.com/VistaLargaGames/Way-of-the-Warrior-Platinum/releases/latest)** · [Trailer · 1:08](previews/trailer.mp4?raw=true) · [Features](#features) · [Screenshots](#choose-your-fighter) · [Fighter guide](GUIDE.md) · [Arenas](ARENAS.md) · [Controls](#controls)
+**[▶ Watch the trailer on YouTube](https://youtu.be/2bG6Yu-2y4Q?is=Jo7SrfzzhSx9VmO9)** · **[Downloads](https://github.com/VistaLargaGames/Way-of-the-Warrior-Platinum/releases/latest)** · [Features](#features) · [Screenshots](#choose-your-fighter) · [Fighter guide](GUIDE.md) · [Arenas](ARENAS.md) · [Controls](#controls)
 
-[![Way of the Warrior Platinum — watch the gameplay trailer](previews/cover.jpg)](previews/trailer.mp4?raw=true)
+[![Way of the Warrior Platinum — watch the trailer on YouTube](previews/cover.jpg)](https://youtu.be/2bG6Yu-2y4Q?is=Jo7SrfzzhSx9VmO9)
 
 A fan-made fighting game from **Vista Larga Games**. Take one of 15 fighters through the tournament, challenge a friend locally, or practice a four-hit launcher. Choose Original for classic timing or Modern for timed combos and a 60 FPS target.
 
