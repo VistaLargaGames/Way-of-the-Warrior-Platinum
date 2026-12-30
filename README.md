@@ -1,10 +1,10 @@
 # Way of the Warrior Platinum
 
+**[Downloads](https://github.com/VistaLargaGames/Way-of-the-Warrior-Platinum/releases/latest)** · [Trailer · 1:08](previews/trailer.mp4?raw=true) · [Features](#features) · [Screenshots](#choose-your-fighter) · [Fighter guide](GUIDE.md) · [Arenas](ARENAS.md) · [Controls](#controls)
+
 [![Way of the Warrior Platinum — watch the gameplay trailer](previews/cover.jpg)](previews/trailer.mp4?raw=true)
 
-**[Watch the trailer · 1:08](previews/trailer.mp4?raw=true)** · [Features](#features) · [Fighter guide](GUIDE.md) · [Arena gallery](ARENAS.md) · [Controls](#controls)
-
-A fan-made fighting game from **Vista Larga Games**. Climb the tournament ladder with classic controls, or play Modern and turn a well-timed punch into a four-hit air combo.
+A fan-made fighting game from **Vista Larga Games**. Take one of 15 fighters through the tournament, challenge a friend locally, or practice a four-hit launcher. Choose Original for classic timing or Modern for timed combos and a 60 FPS target.
 
 ## Features
 
@@ -71,6 +71,12 @@ You have **10 seconds** to finish a dizzy opponent. Get close and face them. On 
 | ![Touch controls during a jump in the Dojo](previews/touch.jpg) | ![Stage positions and shortcut buttons](previews/commands.jpg) |
 
 On touch, tap a fighter twice to confirm. Slide across the D-pad for diagonals. Open **Pause → Combos** in Modern to see the buttons for either fighter.
+
+## Downloads
+
+[Choose your platform in Releases](https://github.com/VistaLargaGames/Way-of-the-Warrior-Platinum/releases/latest). Windows, macOS, Linux, Android, Android Lite, iOS, Xbox Dev Mode, PlayStation and both Switch exports are on the same page.
+
+The iOS build requires a registered device. The PlayStation download is a PS4 package for testing, with PS5 compatibility unconfirmed. The Switch 2 launcher is experimental. All console versions still need hardware testing.
 
 ## Beta
 
